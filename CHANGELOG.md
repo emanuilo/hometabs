@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Development: each pull request gets one Claude design-review comment,
+  following `REVIEW.md` and updated on every push. It needs a
+  `CLAUDE_CODE_OAUTH_TOKEN` (or `ANTHROPIC_API_KEY`) repository secret.
+
 - Development: [code-shape-kit](https://github.com/emanuilo/code-shape-kit)
   checks the code's shape (`uv run code-shape check`, Python 3.11+; also in
   CI). `bot.py` is now the `hometabs.bot` package, and only `config.py` reads
